@@ -1,0 +1,46 @@
+{
+ "reference_code": "WFA0137",
+ "organiser": "Insight Fusion Analytics (IFA), Mumbai",
+ "timezone": "IST",
+ "dates": {
+  "release": "Thursday 3 December 2026, 10:00",
+  "question_hour": "Friday 4 December 2026, 19:00 to 19:30",
+  "deadline": "Sunday 6 December 2026, 23:59",
+  "selection_results": "Tuesday 8 December 2026, 18:00",
+  "orientation": "Wednesday 9 December 2026, 19:00 to 20:30",
+  "checkpoint_1": "Thursday 10 December 2026, 21:00",
+  "checkpoint_2": "Friday 11 December 2026, 21:00",
+  "code_freeze": "Saturday 12 December 2026, 12:00",
+  "bug_hunt_opens": "Saturday 12 December 2026, 12:30",
+  "bug_hunt_closes": "Sunday 13 December 2026, 09:00",
+  "bug_reports_window": "Sunday 13 December 2026, 11:00 to 13:00",
+  "demos": "Sunday 13 December 2026, 14:00 to 18:30",
+  "final_results": "Tuesday 15 December 2026, 20:00"
+ },
+ "effort_hours": "4 to 6 hours",
+ "score_total": 100,
+ "score_axes": {
+  "A touchpoint log": 25,
+  "B depth of the step": 35,
+  "C it works, with tests": 20,
+  "D repo and handover": 10,
+  "E video": 10
+ },
+ "selection_threshold": 60,
+ "video": "5 minutes or less, unlisted YouTube, Loom or Google Drive, viewable without sign in",
+ "repo_name": "wfa-test-{reference code}",
+ "hard_gates": [
+  "the repo opens without a login",
+  "the reference code is in the repo name or the README first line",
+  "the video opens without sign in",
+  "only synthetic data",
+  "no secrets committed"
+ ],
+ "steps": [
+  "B1 answer applicant questions",
+  "B2 match applicants across sources",
+  "B3 check a test task submission"
+ ],
+ "stack": "any language is fine, Python is the most common in our team",
+ "unpaid": true
+}

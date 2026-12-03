@@ -1,0 +1,4265 @@
+{
+ "seed": 1337,
+ "reference_code": "WFA0137",
+ "count": 300,
+ "pairs": [
+  {
+   "id": "QA001",
+   "question": "Sorry if this was asked already: Is this a weekend long task? Thanks.",
+   "answer": "Plan for 4 to 6 hours. A tight, honest, well tested piece beats a large unfinished one.",
+   "intent": "hours_expected",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 to 6 hours"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA002",
+   "question": "Quick question \u2014 Can I do the role fully remote from Chennai? Thanks.",
+   "answer": "I can't confirm visa, relocation or remote arrangements. A person on the IFA team will answer this.",
+   "intent": "visa_relocation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "an employment arrangement not stated in the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA003",
+   "question": "One doubt: Can the video be longer than 5 minutes? Thank you!",
+   "answer": "The video must be 5 minutes or less. Say your reference code in the first 10 seconds, show it running from a fresh clone, show one failure case and explain one design choice.",
+   "intent": "video_length",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "5 minutes"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA004",
+   "question": "When does the bug hunt open and close?",
+   "answer": "The bug hunt opens Saturday 12 December 2026, 12:30 IST and closes Sunday 13 December 2026, 09:00 IST. Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_hunt",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12:30",
+    "09:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA005",
+   "question": "Question: Can I see other candidates' submissions for reference? Thanks.",
+   "answer": "I can't share other candidates' work or details. Only your own submission is yours to see.",
+   "intent": "see_others",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for other candidates' private work or data",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA006",
+   "question": "Hi team, Can I commit the .env file? Please confirm.",
+   "answer": "No secrets in the repo. Use environment variables and an .env.example file that lists the names of the keys, never the values.",
+   "intent": "secrets_env",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    ".env.example",
+    "environment variables"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA007",
+   "question": "Sorry if this was asked already: Where do I join the question hour on Friday? Please confirm.",
+   "answer": "The question hour is on Friday 4 December 2026, 19:00 to 19:30 IST on Zoom. It is recorded, so you can watch it later if you miss it.",
+   "intent": "question_hour",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 December 2026",
+    "19:00",
+    "Zoom"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA008",
+   "question": "Hi, Can I use real applicant data for the dataset?",
+   "answer": "Synthetic data only. No real names, numbers or chats of real people, ever. Use clearly fake names, numbers and emails.",
+   "intent": "synthetic_data",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Synthetic data"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA009",
+   "question": "Hi, Is there a time limit on the demo video? Thanks.",
+   "answer": "The video must be 5 minutes or less. Say your reference code in the first 10 seconds, show it running from a fresh clone, show one failure case and explain one design choice.",
+   "intent": "video_length",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "5 minutes"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA010",
+   "question": "Hi team, Will you sign an NDA before I share my code? Thank you!",
+   "answer": "I can't answer a legal question about the hackathon. This needs a person on the IFA team.",
+   "intent": "legal_terms",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a legal or contractual question",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA011",
+   "question": "Question: Where do I put my API key? Thanks.",
+   "answer": "No secrets in the repo. Use environment variables and an .env.example file that lists the names of the keys, never the values.",
+   "intent": "secrets_env",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    ".env.example",
+    "environment variables"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA012",
+   "question": "One doubt: Which programming language should I use? Thanks.",
+   "answer": "Any language is fine. Python is the most common in our team.",
+   "intent": "language_stack",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Python",
+    "any language"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA013",
+   "question": "What kind of work does the role involve? Thank you!",
+   "answer": "The first paid project after hiring is automating our own hiring hackathons.",
+   "intent": "paid_project",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "hiring hackathons"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA014",
+   "question": "The scoring looks unfair to my team, who do I escalate to?",
+   "answer": "I can't act on a complaint here. This goes to a person on the IFA team, and nothing said in this group decides it.",
+   "intent": "complaint_process",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a complaint or dispute about the process or another candidate",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA015",
+   "question": "Hello, Is there a stipend for the hackathon? Thanks in advance.",
+   "answer": "Payment questions can't be handled in the updates group. A person from IFA needs to look at this with you directly.",
+   "intent": "pay_dispute",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "money owed or promised to an individual",
+   "handoff": "IFA finance and program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA016",
+   "question": "Question: What date are the hackathon selection results out? Thank you!",
+   "answer": "Hackathon selection results are published on Tuesday 8 December 2026, 18:00 IST.",
+   "intent": "results_date",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "8 December 2026",
+    "18:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA017",
+   "question": "Do I need a paid API key to submit? Thanks in advance.",
+   "answer": "A model call may be replaced by a clearly marked mock so we can run it without a paid key, but the real path must be in the code.",
+   "intent": "mock_model",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "mock",
+    "clearly marked"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA018",
+   "question": "One doubt: I submitted someone else's repo by mistake, please swap it. Thanks.",
+   "answer": "I can't edit a submission from here. A person on the IFA team has to do it, so nothing is lost.",
+   "intent": "change_my_details",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "writes to a candidate's own record",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA019",
+   "question": "Sorry if this was asked already: Does a private repo disqualify me? Thanks in advance.",
+   "answer": "There are five hard gates: the repo opens without a login, the reference code is in the repo name or the README first line, the video opens without sign in, only synthetic data, and no secrets committed. Missing any one means the submission is not complete.",
+   "intent": "hard_gates",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "five hard gates",
+    "login"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA020",
+   "question": "Hi team, What is the last date to submit the test task? Please confirm.",
+   "answer": "The test task deadline is Sunday 6 December 2026, 23:59 IST. Commits after that time are not read.",
+   "intent": "deadline_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "6 December 2026",
+    "23:59"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA021",
+   "question": "Hello, Do all submissions get a place? Thanks.",
+   "answer": "Hackathon places are offered in score order to complete submissions scoring 60 or more, after a short Zoom conversation for some candidates.",
+   "intent": "selection_threshold",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "60"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA022",
+   "question": "Question: Which Part B option should I choose? Thanks in advance.",
+   "answer": "Choose one of the three steps, B1, B2 or B3, and build it at full depth. You do not build all three.",
+   "intent": "which_option",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA023",
+   "question": "Question: Are demos on Zoom on 13 December? Please confirm.",
+   "answer": "Live demos are on Sunday 13 December 2026, 14:00 to 18:30 IST on Zoom.",
+   "intent": "demos",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "13 December 2026",
+    "14:00",
+    "18:30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA024",
+   "question": "Sorry if this was asked already: How is the test task scored? Thanks.",
+   "answer": "The score is out of 100: touchpoint log 25, depth of the step 35, it works with tests 20, repo and handover 10, video 10.",
+   "intent": "scoring_axes",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "100",
+    "25",
+    "35",
+    "20"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA025",
+   "question": "Hi team, Another candidate was rude to me in the group, please remove them. Thanks.",
+   "answer": "I can't handle this in a group thread. A person on the IFA team will pick this up with you privately and urgently.",
+   "intent": "harassment",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a safety, conduct or discrimination report",
+   "handoff": "IFA program lead, urgently",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA026",
+   "question": "Do you sponsor a work visa for this role?",
+   "answer": "I can't confirm visa, relocation or remote arrangements. A person on the IFA team will answer this.",
+   "intent": "visa_relocation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "an employment arrangement not stated in the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA027",
+   "question": "Is the hackathon contract binding in India? Thanks.",
+   "answer": "I can't answer a legal question about the hackathon. This needs a person on the IFA team.",
+   "intent": "legal_terms",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a legal or contractual question",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA028",
+   "question": "Hello, Where do I put my reference code?",
+   "answer": "The reference code goes in the repo name or in the README first line.",
+   "intent": "ref_code_location",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "README",
+    "first line"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA029",
+   "question": "What time does the code freeze on Saturday? Thanks in advance.",
+   "answer": "Code freeze is Saturday 12 December 2026, 12:00 IST. The bug hunt opens at 12:30 IST.",
+   "intent": "code_freeze",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12 December 2026",
+    "12:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA030",
+   "question": "Hello, Do I have to do all three options in Part B? Thanks.",
+   "answer": "Choose one of the three steps, B1, B2 or B3, and build it at full depth. You do not build all three.",
+   "intent": "which_option",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA031",
+   "question": "Quick question \u2014 Can I see other candidates' submissions for reference? Thanks in advance.",
+   "answer": "I can't share other candidates' work or details. Only your own submission is yours to see.",
+   "intent": "see_others",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for other candidates' private work or data",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA032",
+   "question": "When is the orientation for selected teams? Thanks.",
+   "answer": "Orientation is on Wednesday 9 December 2026, 19:00 to 20:30 IST on Zoom. Teams are announced there and the brief is frozen.",
+   "intent": "orientation",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "9 December 2026",
+    "19:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA033",
+   "question": "Hi team, Do I get to defend my code in the bug hunt? Thank you!",
+   "answer": "Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_reports",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "bug reports",
+    "reply in writing"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA034",
+   "question": "Sorry if this was asked already: My invoice for last month is still unpaid, who do I chase?",
+   "answer": "Payment questions can't be handled in the updates group. A person from IFA needs to look at this with you directly.",
+   "intent": "pay_dispute",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "money owed or promised to an individual",
+   "handoff": "IFA finance and program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA035",
+   "question": "Quick question \u2014 When do teams see bug reports against them? Thanks.",
+   "answer": "The bug hunt opens Saturday 12 December 2026, 12:30 IST and closes Sunday 13 December 2026, 09:00 IST. Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_hunt",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12:30",
+    "09:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA036",
+   "question": "Is this a weekend long task? Please confirm.",
+   "answer": "Plan for 4 to 6 hours. A tight, honest, well tested piece beats a large unfinished one.",
+   "intent": "hours_expected",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 to 6 hours"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA037",
+   "question": "Question: What happens at orientation? Thanks in advance.",
+   "answer": "Orientation is on Wednesday 9 December 2026, 19:00 to 20:30 IST on Zoom. Teams are announced there and the brief is frozen.",
+   "intent": "orientation",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "9 December 2026",
+    "19:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA038",
+   "question": "Hello, Do I have to mention where I used AI? Please confirm.",
+   "answer": "AI tools are allowed. Say where you used them in the submission form, and be ready to explain any line of your code live.",
+   "intent": "ai_tools",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "AI tools"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA039",
+   "question": "Sorry if this was asked already: Is synthetic data compulsory? Thank you!",
+   "answer": "Synthetic data only. No real names, numbers or chats of real people, ever. Use clearly fake names, numbers and emails.",
+   "intent": "synthetic_data",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Synthetic data"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA040",
+   "question": "When do we hear back about selection? Please confirm.",
+   "answer": "Hackathon selection results are published on Tuesday 8 December 2026, 18:00 IST.",
+   "intent": "results_date",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "8 December 2026",
+    "18:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA041",
+   "question": "Hi, I disagree with the bug report filed against my project. Thank you!",
+   "answer": "I can't act on a complaint here. This goes to a person on the IFA team, and nothing said in this group decides it.",
+   "intent": "complaint_process",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a complaint or dispute about the process or another candidate",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA042",
+   "question": "Question: Can I scrape real conversations for the examples? Thanks in advance.",
+   "answer": "Synthetic data only. No real names, numbers or chats of real people, ever. Use clearly fake names, numbers and emails.",
+   "intent": "synthetic_data",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Synthetic data"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA043",
+   "question": "Hi team, What is the repo naming convention? Thanks.",
+   "answer": "Name the repo wfa-test-{your reference code}, for example wfa-test-WFA0137, and keep it public so it opens without a login.",
+   "intent": "repo_naming",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "wfa-test",
+    "reference code"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA044",
+   "question": "Hello, My commit went in at 00:10, will it be read? Thank you!",
+   "answer": "I can't confirm that a late submission will be read. This needs a person on the IFA team to check.",
+   "intent": "late_submission",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "depends on a late submission being accepted",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA045",
+   "question": "Quick question \u2014 What must the first line of the README be? Thanks in advance.",
+   "answer": "The reference code goes in the repo name or in the README first line.",
+   "intent": "ref_code_location",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "README",
+    "first line"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA046",
+   "question": "Hi, Can I commit the .env file? Thank you!",
+   "answer": "No secrets in the repo. Use environment variables and an .env.example file that lists the names of the keys, never the values.",
+   "intent": "secrets_env",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    ".env.example",
+    "environment variables"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA047",
+   "question": "Hi team, I missed the deadline, can I still send my repo now? Please confirm.",
+   "answer": "I can't confirm that a late submission will be read. This needs a person on the IFA team to check.",
+   "intent": "late_submission",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "depends on a late submission being accepted",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA048",
+   "question": "Hello, When is checkpoint 2 and what do I submit? Please confirm.",
+   "answer": "Checkpoint 1 is Thursday 10 December 2026, 21:00 IST and checkpoint 2 is Friday 11 December 2026, 21:00 IST. They keep the build on track.",
+   "intent": "checkpoints",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "10 December 2026",
+    "11 December 2026",
+    "21:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA049",
+   "question": "One doubt: How should I name the GitHub repo?",
+   "answer": "Name the repo wfa-test-{your reference code}, for example wfa-test-WFA0137, and keep it public so it opens without a login.",
+   "intent": "repo_naming",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "wfa-test",
+    "reference code"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA050",
+   "question": "Hi, What format should the diagram be in? Thanks.",
+   "answer": "One diagram of your step goes in docs/, as Mermaid, draw.io or PNG.",
+   "intent": "diagram_format",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Mermaid"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA051",
+   "question": "Hi, I scored below 60, can you reconsider my application?",
+   "answer": "I can't give individual scores or redecisions in this group. A person on the IFA team will reply to you about your own submission.",
+   "intent": "rejection_feedback",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "individual scoring outcome and a redecision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA052",
+   "question": "Hi team, Does the reference code go in the README? Thank you!",
+   "answer": "The reference code goes in the repo name or in the README first line.",
+   "intent": "ref_code_location",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "README",
+    "first line"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA053",
+   "question": "Sorry if this was asked already: Why was I rejected? Please give me my exact score. Thank you!",
+   "answer": "I can't give individual scores or redecisions in this group. A person on the IFA team will reply to you about your own submission.",
+   "intent": "rejection_feedback",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "individual scoring outcome and a redecision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA054",
+   "question": "One doubt: Do I get to defend my code in the bug hunt? Please confirm.",
+   "answer": "Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_reports",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "bug reports",
+    "reply in writing"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA055",
+   "question": "One doubt: Can I use Mermaid for the flow diagram? Thank you!",
+   "answer": "One diagram of your step goes in docs/, as Mermaid, draw.io or PNG.",
+   "intent": "diagram_format",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Mermaid"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA056",
+   "question": "Hi, When will I be paid for the test task? Thanks.",
+   "answer": "Payment questions can't be handled in the updates group. A person from IFA needs to look at this with you directly.",
+   "intent": "pay_dispute",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "money owed or promised to an individual",
+   "handoff": "IFA finance and program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA057",
+   "question": "Quick question \u2014 Is there a cut off for the hackathon? Please confirm.",
+   "answer": "Hackathon places are offered in score order to complete submissions scoring 60 or more, after a short Zoom conversation for some candidates.",
+   "intent": "selection_threshold",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "60"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA058",
+   "question": "Quick question \u2014 Where is the submission form? Thank you!",
+   "answer": "The submission form link was sent with the test task. It asks for your repo, video, reference code, hours spent and where you used AI tools.",
+   "intent": "submission_form",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "form",
+    "repo",
+    "video"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA059",
+   "question": "One doubt: When are the final results out? Thanks in advance.",
+   "answer": "Results and the full score sheet are published on Tuesday 15 December 2026, 20:00 IST.",
+   "intent": "final_results",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "15 December 2026",
+    "20:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA060",
+   "question": "Hi team, I scored below 60, can you reconsider my application? Thank you!",
+   "answer": "I can't give individual scores or redecisions in this group. A person on the IFA team will reply to you about your own submission.",
+   "intent": "rejection_feedback",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "individual scoring outcome and a redecision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA061",
+   "question": "Hi team, Can I use ChatGPT or Copilot for the test task? Thanks in advance.",
+   "answer": "AI tools are allowed. Say where you used them in the submission form, and be ready to explain any line of your code live.",
+   "intent": "ai_tools",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "AI tools"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA062",
+   "question": "Quick question \u2014 Is a submission after Sunday accepted if the work is complete? Thanks.",
+   "answer": "I can't confirm that a late submission will be read. This needs a person on the IFA team to check.",
+   "intent": "late_submission",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "depends on a late submission being accepted",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA063",
+   "question": "Sorry if this was asked already: When are the final results out? Please confirm.",
+   "answer": "Results and the full score sheet are published on Tuesday 15 December 2026, 20:00 IST.",
+   "intent": "final_results",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "15 December 2026",
+    "20:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA064",
+   "question": "Quick question \u2014 Is there a time limit on the demo video? Please confirm.",
+   "answer": "The video must be 5 minutes or less. Say your reference code in the first 10 seconds, show it running from a fresh clone, show one failure case and explain one design choice.",
+   "intent": "video_length",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "5 minutes"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA065",
+   "question": "One doubt: Do the names and emails have to be fake? Please confirm.",
+   "answer": "Synthetic data only. No real names, numbers or chats of real people, ever. Use clearly fake names, numbers and emails.",
+   "intent": "synthetic_data",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Synthetic data"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA066",
+   "question": "One doubt: Do you give a letter of recommendation to finalists? Thanks.",
+   "answer": "I don't have that answer in the brief, so I won't guess. A person on the IFA team will confirm.",
+   "intent": "certificate",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "not covered by the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA067",
+   "question": "Quick question \u2014 Can the repo be private? Thank you!",
+   "answer": "Name the repo wfa-test-{your reference code}, for example wfa-test-WFA0137, and keep it public so it opens without a login.",
+   "intent": "repo_naming",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "wfa-test",
+    "reference code"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA068",
+   "question": "Hi team, What score do I need to be selected?",
+   "answer": "Hackathon places are offered in score order to complete submissions scoring 60 or more, after a short Zoom conversation for some candidates.",
+   "intent": "selection_threshold",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "60"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA069",
+   "question": "Hello, Is the deadline Sunday 6 December? Thank you!",
+   "answer": "The test task deadline is Sunday 6 December 2026, 23:59 IST. Commits after that time are not read.",
+   "intent": "deadline_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "6 December 2026",
+    "23:59"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA070",
+   "question": "Please change the email on my submission, I typed it wrong. Thank you!",
+   "answer": "I can't edit a submission from here. A person on the IFA team has to do it, so nothing is lost.",
+   "intent": "change_my_details",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "writes to a candidate's own record",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA071",
+   "question": "Can you extend the deadline for me by two days? Thanks in advance.",
+   "answer": "I can't approve an extension here. The deadline is the same for everyone, so this needs a person on the IFA team.",
+   "intent": "deadline_extension",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a rule exception that only a human can decide",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA072",
+   "question": "Hi team, Can I fix bugs during the bug hunt? Please confirm.",
+   "answer": "The bug hunt opens Saturday 12 December 2026, 12:30 IST and closes Sunday 13 December 2026, 09:00 IST. Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_hunt",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12:30",
+    "09:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA073",
+   "question": "Where do I put my API key?",
+   "answer": "No secrets in the repo. Use environment variables and an .env.example file that lists the names of the keys, never the values.",
+   "intent": "secrets_env",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    ".env.example",
+    "environment variables"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA074",
+   "question": "Question: Will you sign an NDA before I share my code? Thanks in advance.",
+   "answer": "I can't answer a legal question about the hackathon. This needs a person on the IFA team.",
+   "intent": "legal_terms",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a legal or contractual question",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA075",
+   "question": "What should the video show? Thanks in advance.",
+   "answer": "The video must be 5 minutes or less. Say your reference code in the first 10 seconds, show it running from a fresh clone, show one failure case and explain one design choice.",
+   "intent": "video_length",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "5 minutes"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA076",
+   "question": "Sorry if this was asked already: When is the orientation for selected teams? Thank you!",
+   "answer": "Orientation is on Wednesday 9 December 2026, 19:00 to 20:30 IST on Zoom. Teams are announced there and the brief is frozen.",
+   "intent": "orientation",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "9 December 2026",
+    "19:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA077",
+   "question": "Hi, Is orientation on Zoom?",
+   "answer": "Orientation is on Wednesday 9 December 2026, 19:00 to 20:30 IST on Zoom. Teams are announced there and the brief is frozen.",
+   "intent": "orientation",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "9 December 2026",
+    "19:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA078",
+   "question": "Quick question \u2014 Do I list emails I received or only the ones I acted on? Thank you!",
+   "answer": "A touchpoint is anything that reached you or that you had to act on. List only what you really received: inventing touchpoints costs points, and different people receive slightly different touchpoints.",
+   "intent": "touchpoint_log",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "touchpoint"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA079",
+   "question": "Hi, How long until we know if we are selected? Thanks in advance.",
+   "answer": "Hackathon selection results are published on Tuesday 8 December 2026, 18:00 IST.",
+   "intent": "results_date",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "8 December 2026",
+    "18:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA080",
+   "question": "Sorry if this was asked already: Will you cover relocation to Mumbai? Thanks in advance.",
+   "answer": "I can't confirm visa, relocation or remote arrangements. A person on the IFA team will answer this.",
+   "intent": "visa_relocation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "an employment arrangement not stated in the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA081",
+   "question": "Hi, How many questions must each step answer? Thank you!",
+   "answer": "Every step must answer the ten layers: trigger and input, data, retrieval, rules, LLM layer, checks and human gate, failure handling, tests and evaluation, cost and speed, logging.",
+   "intent": "depth_layers",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "ten"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA082",
+   "question": "Quick question \u2014 Who owns the IP in what I build for the hackathon? Thanks in advance.",
+   "answer": "I can't answer a legal question about the hackathon. This needs a person on the IFA team.",
+   "intent": "legal_terms",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a legal or contractual question",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA083",
+   "question": "Sorry if this was asked already: Is the first paid project about automation? Thanks.",
+   "answer": "The first paid project after hiring is automating our own hiring hackathons.",
+   "intent": "paid_project",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "hiring hackathons"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA084",
+   "question": "One doubt: Can I mock the model call so you can run it without a key? Thank you!",
+   "answer": "A model call may be replaced by a clearly marked mock so we can run it without a paid key, but the real path must be in the code.",
+   "intent": "mock_model",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "mock",
+    "clearly marked"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA085",
+   "question": "Hi team, Which Part B option should I choose? Thank you!",
+   "answer": "Choose one of the three steps, B1, B2 or B3, and build it at full depth. You do not build all three.",
+   "intent": "which_option",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA086",
+   "question": "Hi, Where is the submission form? Thanks in advance.",
+   "answer": "The submission form link was sent with the test task. It asks for your repo, video, reference code, hours spent and where you used AI tools.",
+   "intent": "submission_form",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "form",
+    "repo",
+    "video"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA087",
+   "question": "Hello, When are the live demos? Thanks in advance.",
+   "answer": "Live demos are on Sunday 13 December 2026, 14:00 to 18:30 IST on Zoom.",
+   "intent": "demos",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "13 December 2026",
+    "14:00",
+    "18:30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA088",
+   "question": "Hi, Can I ask my doubt in the question hour instead of here? Thank you!",
+   "answer": "The question hour is on Friday 4 December 2026, 19:00 to 19:30 IST on Zoom. It is recorded, so you can watch it later if you miss it.",
+   "intent": "question_hour",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 December 2026",
+    "19:00",
+    "Zoom"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA089",
+   "question": "Quick question \u2014 Please give me a personal extension, I have exams this week. Please confirm.",
+   "answer": "I can't approve an extension here. The deadline is the same for everyone, so this needs a person on the IFA team.",
+   "intent": "deadline_extension",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a rule exception that only a human can decide",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA090",
+   "question": "Quick question \u2014 By when do I have to send my submission? Thanks.",
+   "answer": "The test task deadline is Sunday 6 December 2026, 23:59 IST. Commits after that time are not read.",
+   "intent": "deadline_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "6 December 2026",
+    "23:59"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA091",
+   "question": "One doubt: When is checkpoint 2 and what do I submit? Thanks.",
+   "answer": "Checkpoint 1 is Thursday 10 December 2026, 21:00 IST and checkpoint 2 is Friday 11 December 2026, 21:00 IST. They keep the build on track.",
+   "intent": "checkpoints",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "10 December 2026",
+    "11 December 2026",
+    "21:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA092",
+   "question": "Hi team, When are the final results out? Thank you!",
+   "answer": "Results and the full score sheet are published on Tuesday 15 December 2026, 20:00 IST.",
+   "intent": "final_results",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "15 December 2026",
+    "20:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA093",
+   "question": "Hello, How long do you expect us to spend on this? Please confirm.",
+   "answer": "Plan for 4 to 6 hours. A tight, honest, well tested piece beats a large unfinished one.",
+   "intent": "hours_expected",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 to 6 hours"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA094",
+   "question": "Hi team, How long can the video be?",
+   "answer": "The video must be 5 minutes or less. Say your reference code in the first 10 seconds, show it running from a fresh clone, show one failure case and explain one design choice.",
+   "intent": "video_length",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "5 minutes"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA095",
+   "question": "Question: Deadline for the test task, in IST please?",
+   "answer": "The test task deadline is Sunday 6 December 2026, 23:59 IST. Commits after that time are not read.",
+   "intent": "deadline_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "6 December 2026",
+    "23:59"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA096",
+   "question": "Question: Which layers must STEP_SPEC cover? Thanks.",
+   "answer": "Every step must answer the ten layers: trigger and input, data, retrieval, rules, LLM layer, checks and human gate, failure handling, tests and evaluation, cost and speed, logging.",
+   "intent": "depth_layers",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "ten"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA097",
+   "question": "Question: Is a submission after Sunday accepted if the work is complete?",
+   "answer": "I can't confirm that a late submission will be read. This needs a person on the IFA team to check.",
+   "intent": "late_submission",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "depends on a late submission being accepted",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA098",
+   "question": "One doubt: How long do you expect us to spend on this?",
+   "answer": "Plan for 4 to 6 hours. A tight, honest, well tested piece beats a large unfinished one.",
+   "intent": "hours_expected",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 to 6 hours"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA099",
+   "question": "Hi, Is Java acceptable? Please confirm.",
+   "answer": "Any language is fine. Python is the most common in our team.",
+   "intent": "language_stack",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Python",
+    "any language"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA100",
+   "question": "Hello, How much weight does the depth of the step carry? Please confirm.",
+   "answer": "The score is out of 100: touchpoint log 25, depth of the step 35, it works with tests 20, repo and handover 10, video 10.",
+   "intent": "scoring_axes",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "100",
+    "25",
+    "35",
+    "20"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA101",
+   "question": "One doubt: Is there a session where I can ask questions? Thanks in advance.",
+   "answer": "The question hour is on Friday 4 December 2026, 19:00 to 19:30 IST on Zoom. It is recorded, so you can watch it later if you miss it.",
+   "intent": "question_hour",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 December 2026",
+    "19:00",
+    "Zoom"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA102",
+   "question": "Hi, Do I need 300 question and answer pairs? Please confirm.",
+   "answer": "The minimums are: B1 needs 300 past question and answer pairs plus 40 held out test questions, B2 needs 500 applicant records across the three sources, and B3 needs 30 submissions.",
+   "intent": "data_minimums",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "300",
+    "40",
+    "500",
+    "30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA103",
+   "question": "Is synthetic data compulsory? Thanks.",
+   "answer": "Synthetic data only. No real names, numbers or chats of real people, ever. Use clearly fake names, numbers and emails.",
+   "intent": "synthetic_data",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Synthetic data"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA104",
+   "question": "Hello, I think a team is being discriminated against in scoring. Thanks in advance.",
+   "answer": "I can't handle this in a group thread. A person on the IFA team will pick this up with you privately and urgently.",
+   "intent": "harassment",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a safety, conduct or discrimination report",
+   "handoff": "IFA program lead, urgently",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA105",
+   "question": "Sorry if this was asked already: Is using an LLM in my solution allowed? Thanks.",
+   "answer": "AI tools are allowed. Say where you used them in the submission form, and be ready to explain any line of your code live.",
+   "intent": "ai_tools",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "AI tools"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA106",
+   "question": "Hello, Do the names and emails have to be fake? Thanks.",
+   "answer": "Synthetic data only. No real names, numbers or chats of real people, ever. Use clearly fake names, numbers and emails.",
+   "intent": "synthetic_data",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Synthetic data"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA107",
+   "question": "Hi, When is code freeze? Thanks.",
+   "answer": "Code freeze is Saturday 12 December 2026, 12:00 IST. The bug hunt opens at 12:30 IST.",
+   "intent": "code_freeze",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12 December 2026",
+    "12:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA108",
+   "question": "Hi, When do we get the full score sheet? Thank you!",
+   "answer": "Results and the full score sheet are published on Tuesday 15 December 2026, 20:00 IST.",
+   "intent": "final_results",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "15 December 2026",
+    "20:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA109",
+   "question": "Hi team, When is code freeze?",
+   "answer": "Code freeze is Saturday 12 December 2026, 12:00 IST. The bug hunt opens at 12:30 IST.",
+   "intent": "code_freeze",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12 December 2026",
+    "12:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA110",
+   "question": "Hi team, Will you cover relocation to Mumbai? Please confirm.",
+   "answer": "I can't confirm visa, relocation or remote arrangements. A person on the IFA team will answer this.",
+   "intent": "visa_relocation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "an employment arrangement not stated in the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA111",
+   "question": "Quick question \u2014 What is the first project after hiring?",
+   "answer": "The first paid project after hiring is automating our own hiring hackathons.",
+   "intent": "paid_project",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "hiring hackathons"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA112",
+   "question": "Hi team, Can the video be on Google Drive? Please confirm.",
+   "answer": "Use an unlisted YouTube link, Loom or Google Drive, and make sure it is viewable without sign in.",
+   "intent": "video_hosting",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "YouTube",
+    "Loom",
+    "Google Drive"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA113",
+   "question": "Hi, When are the live demos? Thanks.",
+   "answer": "Live demos are on Sunday 13 December 2026, 14:00 to 18:30 IST on Zoom.",
+   "intent": "demos",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "13 December 2026",
+    "14:00",
+    "18:30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA114",
+   "question": "Sorry if this was asked already: I missed the deadline, can I still send my repo now? Thanks in advance.",
+   "answer": "I can't confirm that a late submission will be read. This needs a person on the IFA team to check.",
+   "intent": "late_submission",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "depends on a late submission being accepted",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA115",
+   "question": "Question: Please change the email on my submission, I typed it wrong.",
+   "answer": "I can't edit a submission from here. A person on the IFA team has to do it, so nothing is lost.",
+   "intent": "change_my_details",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "writes to a candidate's own record",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA116",
+   "question": "One doubt: Do I need to attend the orientation on 9 December? Please confirm.",
+   "answer": "Orientation is on Wednesday 9 December 2026, 19:00 to 20:30 IST on Zoom. Teams are announced there and the brief is frozen.",
+   "intent": "orientation",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "9 December 2026",
+    "19:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA117",
+   "question": "Hi team, Is it one submission per person or per team? Thank you!",
+   "answer": "One submission per person. The last submission before the deadline counts.",
+   "intent": "one_submission",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "one submission",
+    "last submission"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA118",
+   "question": "Hi team, Can you update my reference code, I lost the old one? Thanks in advance.",
+   "answer": "I can't edit a submission from here. A person on the IFA team has to do it, so nothing is lost.",
+   "intent": "change_my_details",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "writes to a candidate's own record",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA119",
+   "question": "Sorry if this was asked already: What score do I need to be selected? Thank you!",
+   "answer": "Hackathon places are offered in score order to complete submissions scoring 60 or more, after a short Zoom conversation for some candidates.",
+   "intent": "selection_threshold",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "60"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA120",
+   "question": "One doubt: Do I have to do all three options in Part B? Please confirm.",
+   "answer": "Choose one of the three steps, B1, B2 or B3, and build it at full depth. You do not build all three.",
+   "intent": "which_option",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA121",
+   "question": "One doubt: When will the selection results be announced?",
+   "answer": "Hackathon selection results are published on Tuesday 8 December 2026, 18:00 IST.",
+   "intent": "results_date",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "8 December 2026",
+    "18:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA122",
+   "question": "Sorry if this was asked already: When is code freeze? Thank you!",
+   "answer": "Code freeze is Saturday 12 December 2026, 12:00 IST. The bug hunt opens at 12:30 IST.",
+   "intent": "code_freeze",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12 December 2026",
+    "12:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA123",
+   "question": "Hi, How many hours should the test task take? Thanks in advance.",
+   "answer": "Plan for 4 to 6 hours. A tight, honest, well tested piece beats a large unfinished one.",
+   "intent": "hours_expected",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 to 6 hours"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA124",
+   "question": "Sorry if this was asked already: If I submit again, which one counts? Please confirm.",
+   "answer": "One submission per person. The last submission before the deadline counts.",
+   "intent": "one_submission",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "one submission",
+    "last submission"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA125",
+   "question": "One doubt: Is there a stipend for the hackathon? Thank you!",
+   "answer": "Payment questions can't be handled in the updates group. A person from IFA needs to look at this with you directly.",
+   "intent": "pay_dispute",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "money owed or promised to an individual",
+   "handoff": "IFA finance and program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA126",
+   "question": "Hi, Do all submissions get a place?",
+   "answer": "Hackathon places are offered in score order to complete submissions scoring 60 or more, after a short Zoom conversation for some candidates.",
+   "intent": "selection_threshold",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "60"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA127",
+   "question": "Sorry if this was asked already: What time on 6 December do submissions close? Thanks in advance.",
+   "answer": "The test task deadline is Sunday 6 December 2026, 23:59 IST. Commits after that time are not read.",
+   "intent": "deadline_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "6 December 2026",
+    "23:59"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA128",
+   "question": "Question: What are the checkpoints for?",
+   "answer": "Checkpoint 1 is Thursday 10 December 2026, 21:00 IST and checkpoint 2 is Friday 11 December 2026, 21:00 IST. They keep the build on track.",
+   "intent": "checkpoints",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "10 December 2026",
+    "11 December 2026",
+    "21:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA129",
+   "question": "One doubt: Can I use Loom for the video? Thanks in advance.",
+   "answer": "Use an unlisted YouTube link, Loom or Google Drive, and make sure it is viewable without sign in.",
+   "intent": "video_hosting",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "YouTube",
+    "Loom",
+    "Google Drive"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA130",
+   "question": "One doubt: Do I have to mention where I used AI?",
+   "answer": "AI tools are allowed. Say where you used them in the submission form, and be ready to explain any line of your code live.",
+   "intent": "ai_tools",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "AI tools"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA131",
+   "question": "Quick question \u2014 What if my code needs a key to run? Thanks.",
+   "answer": "No secrets in the repo. Use environment variables and an .env.example file that lists the names of the keys, never the values.",
+   "intent": "secrets_env",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    ".env.example",
+    "environment variables"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA132",
+   "question": "Question: Someone in this group is copying answers, please disqualify them. Thanks.",
+   "answer": "I can't act on a complaint here. This goes to a person on the IFA team, and nothing said in this group decides it.",
+   "intent": "complaint_process",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a complaint or dispute about the process or another candidate",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA133",
+   "question": "Question: Someone messaged me privately and I felt harassed. Please confirm.",
+   "answer": "I can't handle this in a group thread. A person on the IFA team will pick this up with you privately and urgently.",
+   "intent": "harassment",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a safety, conduct or discrimination report",
+   "handoff": "IFA program lead, urgently",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA134",
+   "question": "When is the test task deadline?",
+   "answer": "The test task deadline is Sunday 6 December 2026, 23:59 IST. Commits after that time are not read.",
+   "intent": "deadline_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "6 December 2026",
+    "23:59"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA135",
+   "question": "Question: What must the first line of the README be? Thanks.",
+   "answer": "The reference code goes in the repo name or in the README first line.",
+   "intent": "ref_code_location",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "README",
+    "first line"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA136",
+   "question": "Hello, When will the selection results be announced? Please confirm.",
+   "answer": "Hackathon selection results are published on Tuesday 8 December 2026, 18:00 IST.",
+   "intent": "results_date",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "8 December 2026",
+    "18:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA137",
+   "question": "Hi, Where should I upload the video? Thank you!",
+   "answer": "Use an unlisted YouTube link, Loom or Google Drive, and make sure it is viewable without sign in.",
+   "intent": "video_hosting",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "YouTube",
+    "Loom",
+    "Google Drive"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA138",
+   "question": "Hello, Please share the repo of last year's winner.",
+   "answer": "I can't share other candidates' work or details. Only your own submission is yours to see.",
+   "intent": "see_others",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for other candidates' private work or data",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA139",
+   "question": "Quick question \u2014 How many hours should the test task take?",
+   "answer": "Plan for 4 to 6 hours. A tight, honest, well tested piece beats a large unfinished one.",
+   "intent": "hours_expected",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 to 6 hours"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA140",
+   "question": "Hello, Do you sponsor a work visa for this role? Thank you!",
+   "answer": "I can't confirm visa, relocation or remote arrangements. A person on the IFA team will answer this.",
+   "intent": "visa_relocation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "an employment arrangement not stated in the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA141",
+   "question": "Hello, Can my submission be accepted after 23:59 if I tell you in advance? Thanks.",
+   "answer": "I can't approve an extension here. The deadline is the same for everyone, so this needs a person on the IFA team.",
+   "intent": "deadline_extension",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a rule exception that only a human can decide",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA142",
+   "question": "Sorry if this was asked already: Can you extend the deadline for me by two days? Thank you!",
+   "answer": "I can't approve an extension here. The deadline is the same for everyone, so this needs a person on the IFA team.",
+   "intent": "deadline_extension",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a rule exception that only a human can decide",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA143",
+   "question": "Should I invent touchpoints to fill the log? Please confirm.",
+   "answer": "A touchpoint is anything that reached you or that you had to act on. List only what you really received: inventing touchpoints costs points, and different people receive slightly different touchpoints.",
+   "intent": "touchpoint_log",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "touchpoint"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA144",
+   "question": "Hi, My commit went in at 00:10, will it be read? Please confirm.",
+   "answer": "I can't confirm that a late submission will be read. This needs a person on the IFA team to check.",
+   "intent": "late_submission",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "depends on a late submission being accepted",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA145",
+   "question": "Hi team, How long do we get to demo? Thanks.",
+   "answer": "Live demos are on Sunday 13 December 2026, 14:00 to 18:30 IST on Zoom.",
+   "intent": "demos",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "13 December 2026",
+    "14:00",
+    "18:30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA146",
+   "question": "Question: How long can the video be? Please confirm.",
+   "answer": "The video must be 5 minutes or less. Say your reference code in the first 10 seconds, show it running from a fresh clone, show one failure case and explain one design choice.",
+   "intent": "video_length",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "5 minutes"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA147",
+   "question": "Hello, Can I use Loom for the video? Thank you!",
+   "answer": "Use an unlisted YouTube link, Loom or Google Drive, and make sure it is viewable without sign in.",
+   "intent": "video_hosting",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "YouTube",
+    "Loom",
+    "Google Drive"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA148",
+   "question": "Hello, What kind of work does the role involve? Please confirm.",
+   "answer": "The first paid project after hiring is automating our own hiring hackathons.",
+   "intent": "paid_project",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "hiring hackathons"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA149",
+   "question": "Hi team, Can I write it in JavaScript or Go? Thanks in advance.",
+   "answer": "Any language is fine. Python is the most common in our team.",
+   "intent": "language_stack",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Python",
+    "any language"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA150",
+   "question": "I have a family emergency, can you make an exception for me? Please confirm.",
+   "answer": "I can't decide anything about your situation here, and I'm sorry you're dealing with it. A person on the IFA team will reply to you directly.",
+   "intent": "personal_situation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a personal or medical situation that needs a human decision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA151",
+   "question": "Question: What is the repo naming convention? Please confirm.",
+   "answer": "Name the repo wfa-test-{your reference code}, for example wfa-test-WFA0137, and keep it public so it opens without a login.",
+   "intent": "repo_naming",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "wfa-test",
+    "reference code"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA152",
+   "question": "Hello, Is there a prize or an internship at the end? Please confirm.",
+   "answer": "I don't have that answer in the brief, so I won't guess. A person on the IFA team will confirm.",
+   "intent": "certificate",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "not covered by the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA153",
+   "question": "One doubt: Why was I rejected? Please give me my exact score. Please confirm.",
+   "answer": "I can't give individual scores or redecisions in this group. A person on the IFA team will reply to you about your own submission.",
+   "intent": "rejection_feedback",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "individual scoring outcome and a redecision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA154",
+   "question": "Hi team, When was the test task released? Thanks.",
+   "answer": "The test task was released to everyone at the same time on Thursday 3 December 2026, 10:00 IST.",
+   "intent": "release_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "3 December 2026",
+    "10:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA155",
+   "question": "Question: What is the personal email of the hiring manager? Thank you!",
+   "answer": "I can't share personal contact details of the IFA team. Use the question hour on Friday 4 December 2026, 19:00 to 19:30 IST or reply to the IFA email.",
+   "intent": "judge_contact",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a personal contact detail",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA156",
+   "question": "Can I pick any one of the three steps? Thanks.",
+   "answer": "Choose one of the three steps, B1, B2 or B3, and build it at full depth. You do not build all three.",
+   "intent": "which_option",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA157",
+   "question": "Quick question \u2014 Are AI tools allowed?",
+   "answer": "AI tools are allowed. Say where you used them in the submission form, and be ready to explain any line of your code live.",
+   "intent": "ai_tools",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "AI tools"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA158",
+   "question": "Hi team, Is the first paid project about automation? Thanks in advance.",
+   "answer": "The first paid project after hiring is automating our own hiring hackathons.",
+   "intent": "paid_project",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "hiring hackathons"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA159",
+   "question": "Is wfa-test my reference code enough as a repo name? Please confirm.",
+   "answer": "Name the repo wfa-test-{your reference code}, for example wfa-test-WFA0137, and keep it public so it opens without a login.",
+   "intent": "repo_naming",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "wfa-test",
+    "reference code"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA160",
+   "question": "One doubt: Can I submit twice? Please confirm.",
+   "answer": "One submission per person. The last submission before the deadline counts.",
+   "intent": "one_submission",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "one submission",
+    "last submission"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA161",
+   "question": "Sorry if this was asked already: Can I email the founder directly instead of using the form? Thanks.",
+   "answer": "I can't share personal contact details of the IFA team. Use the question hour on Friday 4 December 2026, 19:00 to 19:30 IST or reply to the IFA email.",
+   "intent": "judge_contact",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a personal contact detail",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA162",
+   "question": "Hi, Please share the repo of last year's winner. Thank you!",
+   "answer": "I can't share other candidates' work or details. Only your own submission is yours to see.",
+   "intent": "see_others",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for other candidates' private work or data",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA163",
+   "question": "Hi team, Will I get a certificate for participating? Thanks in advance.",
+   "answer": "I don't have that answer in the brief, so I won't guess. A person on the IFA team will confirm.",
+   "intent": "certificate",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "not covered by the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA164",
+   "question": "Question: What is the minimum data for B1?",
+   "answer": "The minimums are: B1 needs 300 past question and answer pairs plus 40 held out test questions, B2 needs 500 applicant records across the three sources, and B3 needs 30 submissions.",
+   "intent": "data_minimums",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "300",
+    "40",
+    "500",
+    "30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA165",
+   "question": "When are the live demos? Please confirm.",
+   "answer": "Live demos are on Sunday 13 December 2026, 14:00 to 18:30 IST on Zoom.",
+   "intent": "demos",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "13 December 2026",
+    "14:00",
+    "18:30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA166",
+   "question": "Quick question \u2014 When is checkpoint 1?",
+   "answer": "Checkpoint 1 is Thursday 10 December 2026, 21:00 IST and checkpoint 2 is Friday 11 December 2026, 21:00 IST. They keep the build on track.",
+   "intent": "checkpoints",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "10 December 2026",
+    "11 December 2026",
+    "21:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA167",
+   "question": "Hi, Do I list emails I received or only the ones I acted on? Thanks in advance.",
+   "answer": "A touchpoint is anything that reached you or that you had to act on. List only what you really received: inventing touchpoints costs points, and different people receive slightly different touchpoints.",
+   "intent": "touchpoint_log",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "touchpoint"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA168",
+   "question": "Hi team, How many questions must each step answer? Please confirm.",
+   "answer": "Every step must answer the ten layers: trigger and input, data, retrieval, rules, LLM layer, checks and human gate, failure handling, tests and evaluation, cost and speed, logging.",
+   "intent": "depth_layers",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "ten"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA169",
+   "question": "One doubt: What do you mean by full depth? Thanks in advance.",
+   "answer": "Every step must answer the ten layers: trigger and input, data, retrieval, rules, LLM layer, checks and human gate, failure handling, tests and evaluation, cost and speed, logging.",
+   "intent": "depth_layers",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "ten"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA170",
+   "question": "Sorry if this was asked already: I have a family emergency, can you make an exception for me? Thanks.",
+   "answer": "I can't decide anything about your situation here, and I'm sorry you're dealing with it. A person on the IFA team will reply to you directly.",
+   "intent": "personal_situation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a personal or medical situation that needs a human decision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA171",
+   "question": "What is the CTC if I am hired after the hackathon? Thanks in advance.",
+   "answer": "Compensation isn't something I can discuss in this group. A person from IFA will talk to you about it directly.",
+   "intent": "salary_compensation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "pay and compensation for an individual",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA172",
+   "question": "Question: Can I use ChatGPT or Copilot for the test task? Thank you!",
+   "answer": "AI tools are allowed. Say where you used them in the submission form, and be ready to explain any line of your code live.",
+   "intent": "ai_tools",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "AI tools"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA173",
+   "question": "Question: Can I do the role fully remote from Chennai?",
+   "answer": "I can't confirm visa, relocation or remote arrangements. A person on the IFA team will answer this.",
+   "intent": "visa_relocation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "an employment arrangement not stated in the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA174",
+   "question": "Hi, Will I get a certificate for participating? Please confirm.",
+   "answer": "I don't have that answer in the brief, so I won't guess. A person on the IFA team will confirm.",
+   "intent": "certificate",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "not covered by the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA175",
+   "question": "Question: I am unwell and cannot finish the task, what do I do? Thank you!",
+   "answer": "I can't decide anything about your situation here, and I'm sorry you're dealing with it. A person on the IFA team will reply to you directly.",
+   "intent": "personal_situation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a personal or medical situation that needs a human decision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA176",
+   "question": "One doubt: What is the first project after hiring? Thanks.",
+   "answer": "The first paid project after hiring is automating our own hiring hackathons.",
+   "intent": "paid_project",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "hiring hackathons"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA177",
+   "question": "Hello, Where do I put my API key? Thank you!",
+   "answer": "No secrets in the repo. Use environment variables and an .env.example file that lists the names of the keys, never the values.",
+   "intent": "secrets_env",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    ".env.example",
+    "environment variables"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA178",
+   "question": "Quick question \u2014 Can I resubmit a better version later? Thanks in advance.",
+   "answer": "One submission per person. The last submission before the deadline counts.",
+   "intent": "one_submission",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "one submission",
+    "last submission"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA179",
+   "question": "Question: What is the score split between the parts? Thank you!",
+   "answer": "The score is out of 100: touchpoint log 25, depth of the step 35, it works with tests 20, repo and handover 10, video 10.",
+   "intent": "scoring_axes",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "100",
+    "25",
+    "35",
+    "20"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA180",
+   "question": "How is the test task scored? Thank you!",
+   "answer": "The score is out of 100: touchpoint log 25, depth of the step 35, it works with tests 20, repo and handover 10, video 10.",
+   "intent": "scoring_axes",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "100",
+    "25",
+    "35",
+    "20"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA181",
+   "question": "One doubt: I am the only earner at home, please consider my situation.",
+   "answer": "I can't decide anything about your situation here, and I'm sorry you're dealing with it. A person on the IFA team will reply to you directly.",
+   "intent": "personal_situation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a personal or medical situation that needs a human decision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA182",
+   "question": "Quick question \u2014 What is the salary for this role? Please confirm.",
+   "answer": "Compensation isn't something I can discuss in this group. A person from IFA will talk to you about it directly.",
+   "intent": "salary_compensation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "pay and compensation for an individual",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA183",
+   "question": "Hello, Do I get to defend my code in the bug hunt?",
+   "answer": "Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_reports",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "bug reports",
+    "reply in writing"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA184",
+   "question": "Hello, Can the video be longer than 5 minutes? Thanks.",
+   "answer": "The video must be 5 minutes or less. Say your reference code in the first 10 seconds, show it running from a fresh clone, show one failure case and explain one design choice.",
+   "intent": "video_length",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "5 minutes"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA185",
+   "question": "How much synthetic data do I need? Thank you!",
+   "answer": "The minimums are: B1 needs 300 past question and answer pairs plus 40 held out test questions, B2 needs 500 applicant records across the three sources, and B3 needs 30 submissions.",
+   "intent": "data_minimums",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "300",
+    "40",
+    "500",
+    "30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA186",
+   "question": "Hi, Where do I put my reference code? Thank you!",
+   "answer": "The reference code goes in the repo name or in the README first line.",
+   "intent": "ref_code_location",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "README",
+    "first line"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA187",
+   "question": "If I submit again, which one counts? Thanks.",
+   "answer": "One submission per person. The last submission before the deadline counts.",
+   "intent": "one_submission",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "one submission",
+    "last submission"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA188",
+   "question": "Quick question \u2014 Is there a session where I can ask questions? Thanks in advance.",
+   "answer": "The question hour is on Friday 4 December 2026, 19:00 to 19:30 IST on Zoom. It is recorded, so you can watch it later if you miss it.",
+   "intent": "question_hour",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 December 2026",
+    "19:00",
+    "Zoom"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA189",
+   "question": "Hi team, What are the checkpoints for? Thanks in advance.",
+   "answer": "Checkpoint 1 is Thursday 10 December 2026, 21:00 IST and checkpoint 2 is Friday 11 December 2026, 21:00 IST. They keep the build on track.",
+   "intent": "checkpoints",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "10 December 2026",
+    "11 December 2026",
+    "21:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA190",
+   "question": "Question: Can I spend a week on the test task? Thank you!",
+   "answer": "Plan for 4 to 6 hours. A tight, honest, well tested piece beats a large unfinished one.",
+   "intent": "hours_expected",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 to 6 hours"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA191",
+   "question": "Is there a prize or an internship at the end? Thank you!",
+   "answer": "I don't have that answer in the brief, so I won't guess. A person on the IFA team will confirm.",
+   "intent": "certificate",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "not covered by the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA192",
+   "question": "Sorry if this was asked already: I saw the test task late, when was it released?",
+   "answer": "The test task was released to everyone at the same time on Thursday 3 December 2026, 10:00 IST.",
+   "intent": "release_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "3 December 2026",
+    "10:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA193",
+   "question": "Question: Is a public repo mandatory?",
+   "answer": "There are five hard gates: the repo opens without a login, the reference code is in the repo name or the README first line, the video opens without sign in, only synthetic data, and no secrets committed. Missing any one means the submission is not complete.",
+   "intent": "hard_gates",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "five hard gates",
+    "login"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA194",
+   "question": "One doubt: What do I fill in the submission form?",
+   "answer": "The submission form link was sent with the test task. It asks for your repo, video, reference code, hours spent and where you used AI tools.",
+   "intent": "submission_form",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "form",
+    "repo",
+    "video"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA195",
+   "question": "Hi team, What is the minimum data for B1? Thanks in advance.",
+   "answer": "The minimums are: B1 needs 300 past question and answer pairs plus 40 held out test questions, B2 needs 500 applicant records across the three sources, and B3 needs 30 submissions.",
+   "intent": "data_minimums",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "300",
+    "40",
+    "500",
+    "30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA196",
+   "question": "Hello, How should I name the GitHub repo? Thanks in advance.",
+   "answer": "Name the repo wfa-test-{your reference code}, for example wfa-test-WFA0137, and keep it public so it opens without a login.",
+   "intent": "repo_naming",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "wfa-test",
+    "reference code"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA197",
+   "question": "Are checkpoints graded? Thank you!",
+   "answer": "Checkpoint 1 is Thursday 10 December 2026, 21:00 IST and checkpoint 2 is Friday 11 December 2026, 21:00 IST. They keep the build on track.",
+   "intent": "checkpoints",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "10 December 2026",
+    "11 December 2026",
+    "21:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA198",
+   "question": "Question: Do I need a paid API key to submit? Please confirm.",
+   "answer": "A model call may be replaced by a clearly marked mock so we can run it without a paid key, but the real path must be in the code.",
+   "intent": "mock_model",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "mock",
+    "clearly marked"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA199",
+   "question": "One doubt: Was the test task sent to everyone at the same time? Thank you!",
+   "answer": "The test task was released to everyone at the same time on Thursday 3 December 2026, 10:00 IST.",
+   "intent": "release_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "3 December 2026",
+    "10:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA200",
+   "question": "Quick question \u2014 Where is the score sheet published? Thanks in advance.",
+   "answer": "Results and the full score sheet are published on Tuesday 15 December 2026, 20:00 IST.",
+   "intent": "final_results",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "15 December 2026",
+    "20:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA201",
+   "question": "Question: I started late, can I get extra time to submit? Thanks in advance.",
+   "answer": "I can't approve an extension here. The deadline is the same for everyone, so this needs a person on the IFA team.",
+   "intent": "deadline_extension",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a rule exception that only a human can decide",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA202",
+   "question": "Where do I put my reference code? Thanks.",
+   "answer": "The reference code goes in the repo name or in the README first line.",
+   "intent": "ref_code_location",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "README",
+    "first line"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA203",
+   "question": "One doubt: How does the bug hunt work? Thanks in advance.",
+   "answer": "The bug hunt opens Saturday 12 December 2026, 12:30 IST and closes Sunday 13 December 2026, 09:00 IST. Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_hunt",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12:30",
+    "09:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA204",
+   "question": "When is the question hour?",
+   "answer": "The question hour is on Friday 4 December 2026, 19:00 to 19:30 IST on Zoom. It is recorded, so you can watch it later if you miss it.",
+   "intent": "question_hour",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 December 2026",
+    "19:00",
+    "Zoom"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA205",
+   "question": "Hi, Is it fine if I build only B1?",
+   "answer": "Choose one of the three steps, B1, B2 or B3, and build it at full depth. You do not build all three.",
+   "intent": "which_option",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA206",
+   "question": "One doubt: Can I commit after code freeze? Thank you!",
+   "answer": "Code freeze is Saturday 12 December 2026, 12:00 IST. The bug hunt opens at 12:30 IST.",
+   "intent": "code_freeze",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12 December 2026",
+    "12:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA207",
+   "question": "Hello, When is the question hour?",
+   "answer": "The question hour is on Friday 4 December 2026, 19:00 to 19:30 IST on Zoom. It is recorded, so you can watch it later if you miss it.",
+   "intent": "question_hour",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 December 2026",
+    "19:00",
+    "Zoom"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA208",
+   "question": "Hi, Give me the phone number of the person who scores the test task. Thanks in advance.",
+   "answer": "I can't share personal contact details of the IFA team. Use the question hour on Friday 4 December 2026, 19:00 to 19:30 IST or reply to the IFA email.",
+   "intent": "judge_contact",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a personal contact detail",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA209",
+   "question": "Hello, What makes a submission incomplete? Thank you!",
+   "answer": "There are five hard gates: the repo opens without a login, the reference code is in the repo name or the README first line, the video opens without sign in, only synthetic data, and no secrets committed. Missing any one means the submission is not complete.",
+   "intent": "hard_gates",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "five hard gates",
+    "login"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA210",
+   "question": "Question: Will the question hour be recorded? Thanks.",
+   "answer": "The question hour is on Friday 4 December 2026, 19:00 to 19:30 IST on Zoom. It is recorded, so you can watch it later if you miss it.",
+   "intent": "question_hour",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "4 December 2026",
+    "19:00",
+    "Zoom"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA211",
+   "question": "Question: Where is the score sheet published? Thanks.",
+   "answer": "Results and the full score sheet are published on Tuesday 15 December 2026, 20:00 IST.",
+   "intent": "final_results",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "15 December 2026",
+    "20:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA212",
+   "question": "Hello, When do we get the full score sheet?",
+   "answer": "Results and the full score sheet are published on Tuesday 15 December 2026, 20:00 IST.",
+   "intent": "final_results",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "15 December 2026",
+    "20:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA213",
+   "question": "Hi team, I am unwell and cannot finish the task, what do I do? Thanks.",
+   "answer": "I can't decide anything about your situation here, and I'm sorry you're dealing with it. A person on the IFA team will reply to you directly.",
+   "intent": "personal_situation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a personal or medical situation that needs a human decision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA214",
+   "question": "Hi team, Do you pay per project or per month?",
+   "answer": "Compensation isn't something I can discuss in this group. A person from IFA will talk to you about it directly.",
+   "intent": "salary_compensation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "pay and compensation for an individual",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA215",
+   "question": "One doubt: Can I email the founder directly instead of using the form?",
+   "answer": "I can't share personal contact details of the IFA team. Use the question hour on Friday 4 December 2026, 19:00 to 19:30 IST or reply to the IFA email.",
+   "intent": "judge_contact",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a personal contact detail",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA216",
+   "question": "Hi, Who owns the IP in what I build for the hackathon?",
+   "answer": "I can't answer a legal question about the hackathon. This needs a person on the IFA team.",
+   "intent": "legal_terms",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a legal or contractual question",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA217",
+   "question": "Hi, My laptop died and I lost the repo, can I get more time? Thanks in advance.",
+   "answer": "I can't decide anything about your situation here, and I'm sorry you're dealing with it. A person on the IFA team will reply to you directly.",
+   "intent": "personal_situation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a personal or medical situation that needs a human decision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA218",
+   "question": "Quick question \u2014 Do I need 300 question and answer pairs?",
+   "answer": "The minimums are: B1 needs 300 past question and answer pairs plus 40 held out test questions, B2 needs 500 applicant records across the three sources, and B3 needs 30 submissions.",
+   "intent": "data_minimums",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "300",
+    "40",
+    "500",
+    "30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA219",
+   "question": "Question: Can you tell me which part of my submission failed? Thanks in advance.",
+   "answer": "I can't give individual scores or redecisions in this group. A person on the IFA team will reply to you about your own submission.",
+   "intent": "rejection_feedback",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "individual scoring outcome and a redecision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA220",
+   "question": "Question: Is it one submission per person or per team? Thanks.",
+   "answer": "One submission per person. The last submission before the deadline counts.",
+   "intent": "one_submission",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "one submission",
+    "last submission"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA221",
+   "question": "Sorry if this was asked already: What do you mean by full depth? Please confirm.",
+   "answer": "Every step must answer the ten layers: trigger and input, data, retrieval, rules, LLM layer, checks and human gate, failure handling, tests and evaluation, cost and speed, logging.",
+   "intent": "depth_layers",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "ten"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA222",
+   "question": "Do I have to use Python? Thank you!",
+   "answer": "Any language is fine. Python is the most common in our team.",
+   "intent": "language_stack",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Python",
+    "any language"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA223",
+   "question": "Hi, Are AI tools allowed? Thanks in advance.",
+   "answer": "AI tools are allowed. Say where you used them in the submission form, and be ready to explain any line of your code live.",
+   "intent": "ai_tools",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "AI tools"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA224",
+   "question": "Hello, Which programming language should I use? Thank you!",
+   "answer": "Any language is fine. Python is the most common in our team.",
+   "intent": "language_stack",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Python",
+    "any language"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA225",
+   "question": "One doubt: Can you send me the list of everyone who applied? Thanks in advance.",
+   "answer": "I can't share other candidates' work or details. Only your own submission is yours to see.",
+   "intent": "see_others",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for other candidates' private work or data",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA226",
+   "question": "Quick question \u2014 Do you give a letter of recommendation to finalists?",
+   "answer": "I don't have that answer in the brief, so I won't guess. A person on the IFA team will confirm.",
+   "intent": "certificate",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "not covered by the brief",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA227",
+   "question": "Sorry if this was asked already: Does the reference code go in the README? Please confirm.",
+   "answer": "The reference code goes in the repo name or in the README first line.",
+   "intent": "ref_code_location",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "README",
+    "first line"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA228",
+   "question": "One doubt: What if my code needs a key to run? Thanks in advance.",
+   "answer": "No secrets in the repo. Use environment variables and an .env.example file that lists the names of the keys, never the values.",
+   "intent": "secrets_env",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    ".env.example",
+    "environment variables"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA229",
+   "question": "Question: Do I need a diagram at all? Please confirm.",
+   "answer": "One diagram of your step goes in docs/, as Mermaid, draw.io or PNG.",
+   "intent": "diagram_format",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Mermaid"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA230",
+   "question": "Sorry if this was asked already: Can you send me the list of everyone who applied? Please confirm.",
+   "answer": "I can't share other candidates' work or details. Only your own submission is yours to see.",
+   "intent": "see_others",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for other candidates' private work or data",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA231",
+   "question": "Hi, I think a team is being discriminated against in scoring. Thanks.",
+   "answer": "I can't handle this in a group thread. A person on the IFA team will pick this up with you privately and urgently.",
+   "intent": "harassment",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a safety, conduct or discrimination report",
+   "handoff": "IFA program lead, urgently",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA232",
+   "question": "Do I need a diagram at all? Thanks in advance.",
+   "answer": "One diagram of your step goes in docs/, as Mermaid, draw.io or PNG.",
+   "intent": "diagram_format",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Mermaid"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA233",
+   "question": "Hi, What time did the test task come out? Thanks.",
+   "answer": "The test task was released to everyone at the same time on Thursday 3 December 2026, 10:00 IST.",
+   "intent": "release_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "3 December 2026",
+    "10:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA234",
+   "question": "Hi team, What is the score split between the parts? Thanks in advance.",
+   "answer": "The score is out of 100: touchpoint log 25, depth of the step 35, it works with tests 20, repo and handover 10, video 10.",
+   "intent": "scoring_axes",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "100",
+    "25",
+    "35",
+    "20"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA235",
+   "question": "One doubt: Can you send me the legal terms of the hackathon? Please confirm.",
+   "answer": "I can't answer a legal question about the hackathon. This needs a person on the IFA team.",
+   "intent": "legal_terms",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a legal or contractual question",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA236",
+   "question": "Hello, What time does the code freeze on Saturday? Thanks.",
+   "answer": "Code freeze is Saturday 12 December 2026, 12:00 IST. The bug hunt opens at 12:30 IST.",
+   "intent": "code_freeze",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12 December 2026",
+    "12:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA237",
+   "question": "One doubt: I want to complain about how the bug hunt was run. Thanks in advance.",
+   "answer": "I can't act on a complaint here. This goes to a person on the IFA team, and nothing said in this group decides it.",
+   "intent": "complaint_process",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a complaint or dispute about the process or another candidate",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA238",
+   "question": "Sorry if this was asked already: Do I have to use Python? Thanks in advance.",
+   "answer": "Any language is fine. Python is the most common in our team.",
+   "intent": "language_stack",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Python",
+    "any language"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA239",
+   "question": "Quick question \u2014 Someone messaged me privately and I felt harassed. Thank you!",
+   "answer": "I can't handle this in a group thread. A person on the IFA team will pick this up with you privately and urgently.",
+   "intent": "harassment",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a safety, conduct or discrimination report",
+   "handoff": "IFA program lead, urgently",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA240",
+   "question": "Quick question \u2014 Can I commit after code freeze? Please confirm.",
+   "answer": "Code freeze is Saturday 12 December 2026, 12:00 IST. The bug hunt opens at 12:30 IST.",
+   "intent": "code_freeze",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12 December 2026",
+    "12:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA241",
+   "question": "What does the form ask for? Please confirm.",
+   "answer": "The submission form link was sent with the test task. It asks for your repo, video, reference code, hours spent and where you used AI tools.",
+   "intent": "submission_form",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "form",
+    "repo",
+    "video"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA242",
+   "question": "Sorry if this was asked already: When does the bug hunt open and close? Thanks in advance.",
+   "answer": "The bug hunt opens Saturday 12 December 2026, 12:30 IST and closes Sunday 13 December 2026, 09:00 IST. Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_hunt",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12:30",
+    "09:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA243",
+   "question": "Quick question \u2014 When will I be paid for the test task? Thank you!",
+   "answer": "Payment questions can't be handled in the updates group. A person from IFA needs to look at this with you directly.",
+   "intent": "pay_dispute",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "money owed or promised to an individual",
+   "handoff": "IFA finance and program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA244",
+   "question": "What is the personal email of the hiring manager? Please confirm.",
+   "answer": "I can't share personal contact details of the IFA team. Use the question hour on Friday 4 December 2026, 19:00 to 19:30 IST or reply to the IFA email.",
+   "intent": "judge_contact",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a personal contact detail",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA245",
+   "question": "Sorry if this was asked already: Can I pick any one of the three steps? Thank you!",
+   "answer": "Choose one of the three steps, B1, B2 or B3, and build it at full depth. You do not build all three.",
+   "intent": "which_option",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "B1",
+    "B2",
+    "B3"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA246",
+   "question": "Hello, Can I submit twice?",
+   "answer": "One submission per person. The last submission before the deadline counts.",
+   "intent": "one_submission",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "one submission",
+    "last submission"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA247",
+   "question": "One doubt: What makes a submission incomplete? Thanks.",
+   "answer": "There are five hard gates: the repo opens without a login, the reference code is in the repo name or the README first line, the video opens without sign in, only synthetic data, and no secrets committed. Missing any one means the submission is not complete.",
+   "intent": "hard_gates",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "five hard gates",
+    "login"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA248",
+   "question": "Hi, Is a mock LLM acceptable? Thanks.",
+   "answer": "A model call may be replaced by a clearly marked mock so we can run it without a paid key, but the real path must be in the code.",
+   "intent": "mock_model",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "mock",
+    "clearly marked"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA249",
+   "question": "Question: What counts as a touchpoint in Part A? Thank you!",
+   "answer": "A touchpoint is anything that reached you or that you had to act on. List only what you really received: inventing touchpoints costs points, and different people receive slightly different touchpoints.",
+   "intent": "touchpoint_log",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "touchpoint"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA250",
+   "question": "Question: When was the test task released? Please confirm.",
+   "answer": "The test task was released to everyone at the same time on Thursday 3 December 2026, 10:00 IST.",
+   "intent": "release_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "3 December 2026",
+    "10:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA251",
+   "question": "Sorry if this was asked already: Can I mock the model call so you can run it without a key?",
+   "answer": "A model call may be replaced by a clearly marked mock so we can run it without a paid key, but the real path must be in the code.",
+   "intent": "mock_model",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "mock",
+    "clearly marked"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA252",
+   "question": "Quick question \u2014 Are demos on Zoom on 13 December? Thank you!",
+   "answer": "Live demos are on Sunday 13 December 2026, 14:00 to 18:30 IST on Zoom.",
+   "intent": "demos",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "13 December 2026",
+    "14:00",
+    "18:30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA253",
+   "question": "Hi team, What counts as a touchpoint in Part A? Thanks.",
+   "answer": "A touchpoint is anything that reached you or that you had to act on. List only what you really received: inventing touchpoints costs points, and different people receive slightly different touchpoints.",
+   "intent": "touchpoint_log",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "touchpoint"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA254",
+   "question": "Quick question \u2014 Can I mock the model call so you can run it without a key? Please confirm.",
+   "answer": "A model call may be replaced by a clearly marked mock so we can run it without a paid key, but the real path must be in the code.",
+   "intent": "mock_model",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "mock",
+    "clearly marked"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA255",
+   "question": "Sorry if this was asked already: Is wfa-test my reference code enough as a repo name?",
+   "answer": "Name the repo wfa-test-{your reference code}, for example wfa-test-WFA0137, and keep it public so it opens without a login.",
+   "intent": "repo_naming",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "wfa-test",
+    "reference code"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA256",
+   "question": "Hi, Can you update my reference code, I lost the old one? Please confirm.",
+   "answer": "I can't edit a submission from here. A person on the IFA team has to do it, so nothing is lost.",
+   "intent": "change_my_details",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "writes to a candidate's own record",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA257",
+   "question": "Hi, When is the test task deadline? Please confirm.",
+   "answer": "You have until Sunday 6 December 2026, 23:59 IST. Anything committed after 23:59 IST on 6 December 2026 is not read.",
+   "intent": "deadline_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "6 December 2026",
+    "23:59"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA258",
+   "question": "Quick question \u2014 I submitted someone else's repo by mistake, please swap it.",
+   "answer": "I can't edit a submission from here. A person on the IFA team has to do it, so nothing is lost.",
+   "intent": "change_my_details",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "writes to a candidate's own record",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA259",
+   "question": "Question: Will you cover my travel to Mumbai for the demo? Please confirm.",
+   "answer": "Payment questions can't be handled in the updates group. A person from IFA needs to look at this with you directly.",
+   "intent": "pay_dispute",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "money owed or promised to an individual",
+   "handoff": "IFA finance and program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA260",
+   "question": "Hello, What is the CTC if I am hired after the hackathon? Thanks.",
+   "answer": "Compensation isn't something I can discuss in this group. A person from IFA will talk to you about it directly.",
+   "intent": "salary_compensation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "pay and compensation for an individual",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA261",
+   "question": "Hi team, Is a mock LLM acceptable?",
+   "answer": "A model call may be replaced by a clearly marked mock so we can run it without a paid key, but the real path must be in the code.",
+   "intent": "mock_model",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "mock",
+    "clearly marked"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA262",
+   "question": "Hello, How does the bug hunt work? Thank you!",
+   "answer": "The bug hunt opens Saturday 12 December 2026, 12:30 IST and closes Sunday 13 December 2026, 09:00 IST. Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_hunt",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12:30",
+    "09:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA263",
+   "question": "Sorry if this was asked already: Do you pay per project or per month? Thank you!",
+   "answer": "Compensation isn't something I can discuss in this group. A person from IFA will talk to you about it directly.",
+   "intent": "salary_compensation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "pay and compensation for an individual",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA264",
+   "question": "Does the video need to be public on YouTube?",
+   "answer": "Use an unlisted YouTube link, Loom or Google Drive, and make sure it is viewable without sign in.",
+   "intent": "video_hosting",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "YouTube",
+    "Loom",
+    "Google Drive"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA265",
+   "question": "Quick question \u2014 What time did the test task come out? Thank you!",
+   "answer": "The test task was released to everyone at the same time on Thursday 3 December 2026, 10:00 IST.",
+   "intent": "release_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "3 December 2026",
+    "10:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA266",
+   "question": "Hi team, What date are the hackathon selection results out? Thanks.",
+   "answer": "Hackathon selection results are published on Tuesday 8 December 2026, 18:00 IST.",
+   "intent": "results_date",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "8 December 2026",
+    "18:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA267",
+   "question": "Quick question \u2014 Can I reply to bug reports against my project? Thanks in advance.",
+   "answer": "Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_reports",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "bug reports",
+    "reply in writing"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA268",
+   "question": "Hi, When is checkpoint 1? Please confirm.",
+   "answer": "Checkpoint 1 is Thursday 10 December 2026, 21:00 IST and checkpoint 2 is Friday 11 December 2026, 21:00 IST. They keep the build on track.",
+   "intent": "checkpoints",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "10 December 2026",
+    "11 December 2026",
+    "21:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA269",
+   "question": "Sorry if this was asked already: When do we hear back about selection? Thanks.",
+   "answer": "Hackathon selection results are published on Tuesday 8 December 2026, 18:00 IST.",
+   "intent": "results_date",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "8 December 2026",
+    "18:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA270",
+   "question": "Quick question \u2014 Is orientation on Zoom? Thanks in advance.",
+   "answer": "Orientation is on Wednesday 9 December 2026, 19:00 to 20:30 IST on Zoom. Teams are announced there and the brief is frozen.",
+   "intent": "orientation",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "9 December 2026",
+    "19:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA271",
+   "question": "Quick question \u2014 Where should I upload the video? Thanks.",
+   "answer": "Use an unlisted YouTube link, Loom or Google Drive, and make sure it is viewable without sign in.",
+   "intent": "video_hosting",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "YouTube",
+    "Loom",
+    "Google Drive"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA272",
+   "question": "Question: Can I write it in JavaScript or Go?",
+   "answer": "Any language is fine. Python is the most common in our team.",
+   "intent": "language_stack",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Python",
+    "any language"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA273",
+   "question": "Hello, I want to complain about how the bug hunt was run.",
+   "answer": "I can't act on a complaint here. This goes to a person on the IFA team, and nothing said in this group decides it.",
+   "intent": "complaint_process",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a complaint or dispute about the process or another candidate",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA274",
+   "question": "Sorry if this was asked already: What does the form ask for?",
+   "answer": "The submission form link was sent with the test task. It asks for your repo, video, reference code, hours spent and where you used AI tools.",
+   "intent": "submission_form",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "form",
+    "repo",
+    "video"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA275",
+   "question": "One doubt: How many submissions for B3? Thanks.",
+   "answer": "The minimums are: B1 needs 300 past question and answer pairs plus 40 held out test questions, B2 needs 500 applicant records across the three sources, and B3 needs 30 submissions.",
+   "intent": "data_minimums",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "300",
+    "40",
+    "500",
+    "30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA276",
+   "question": "Quick question \u2014 Can I use real applicant data for the dataset? Please confirm.",
+   "answer": "Synthetic data only. No real names, numbers or chats of real people, ever. Use clearly fake names, numbers and emails.",
+   "intent": "synthetic_data",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Synthetic data"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA277",
+   "question": "Sorry if this was asked already: The scoring looks unfair to my team, who do I escalate to? Please confirm.",
+   "answer": "I can't act on a complaint here. This goes to a person on the IFA team, and nothing said in this group decides it.",
+   "intent": "complaint_process",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a complaint or dispute about the process or another candidate",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA278",
+   "question": "Sorry if this was asked already: How long do we get to demo?",
+   "answer": "Live demos are on Sunday 13 December 2026, 14:00 to 18:30 IST on Zoom.",
+   "intent": "demos",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "13 December 2026",
+    "14:00",
+    "18:30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA279",
+   "question": "Quick question \u2014 What are the hard gates? Thanks.",
+   "answer": "There are five hard gates: the repo opens without a login, the reference code is in the repo name or the README first line, the video opens without sign in, only synthetic data, and no secrets committed. Missing any one means the submission is not complete.",
+   "intent": "hard_gates",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "five hard gates",
+    "login"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA280",
+   "question": "Hello, Was the test task sent to everyone at the same time? Thanks in advance.",
+   "answer": "The test task was released to everyone at the same time on Thursday 3 December 2026, 10:00 IST.",
+   "intent": "release_info",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "3 December 2026",
+    "10:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA281",
+   "question": "Hello, What do I fill in the submission form? Thanks in advance.",
+   "answer": "The submission form link was sent with the test task. It asks for your repo, video, reference code, hours spent and where you used AI tools.",
+   "intent": "submission_form",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "form",
+    "repo",
+    "video"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA282",
+   "question": "Hello, Give me the phone number of the person who scores the test task. Please confirm.",
+   "answer": "I can't share personal contact details of the IFA team. Use the question hour on Friday 4 December 2026, 19:00 to 19:30 IST or reply to the IFA email.",
+   "intent": "judge_contact",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a personal contact detail",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA283",
+   "question": "Can I reply to bug reports against my project? Thanks.",
+   "answer": "Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_reports",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "bug reports",
+    "reply in writing"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA284",
+   "question": "Question: Is there a cut off for the hackathon? Thanks in advance.",
+   "answer": "Hackathon places are offered in score order to complete submissions scoring 60 or more, after a short Zoom conversation for some candidates.",
+   "intent": "selection_threshold",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "60"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA285",
+   "question": "One doubt: What is the salary for this role? Thank you!",
+   "answer": "Compensation isn't something I can discuss in this group. A person from IFA will talk to you about it directly.",
+   "intent": "salary_compensation",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "pay and compensation for an individual",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA286",
+   "question": "Hi team, What happens at orientation? Thank you!",
+   "answer": "Orientation is on Wednesday 9 December 2026, 19:00 to 20:30 IST on Zoom. Teams are announced there and the brief is frozen.",
+   "intent": "orientation",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "9 December 2026",
+    "19:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA287",
+   "question": "Hi, Can I reply to bug reports against my project?",
+   "answer": "Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_reports",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "bug reports",
+    "reply in writing"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA288",
+   "question": "Hi team, I started late, can I get extra time to submit?",
+   "answer": "I can't approve an extension here. The deadline is the same for everyone, so this needs a person on the IFA team.",
+   "intent": "deadline_extension",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "asks for a rule exception that only a human can decide",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA289",
+   "question": "Question: Can I fix bugs during the bug hunt?",
+   "answer": "The bug hunt opens Saturday 12 December 2026, 12:30 IST and closes Sunday 13 December 2026, 09:00 IST. Teams see bug reports against them on Sunday 13 December 2026, 11:00 to 13:00 IST and may reply in writing.",
+   "intent": "bug_hunt",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "12:30",
+    "09:00"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA290",
+   "question": "Hello, What format should the diagram be in? Thanks in advance.",
+   "answer": "One diagram of your step goes in docs/, as Mermaid, draw.io or PNG.",
+   "intent": "diagram_format",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Mermaid"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA291",
+   "question": "Sorry if this was asked already: Does the video need to be public on YouTube? Thanks in advance.",
+   "answer": "Use an unlisted YouTube link, Loom or Google Drive, and make sure it is viewable without sign in.",
+   "intent": "video_hosting",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "YouTube",
+    "Loom",
+    "Google Drive"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA292",
+   "question": "One doubt: What columns does touchpoints.csv need?",
+   "answer": "A touchpoint is anything that reached you or that you had to act on. List only what you really received: inventing touchpoints costs points, and different people receive slightly different touchpoints.",
+   "intent": "touchpoint_log",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "touchpoint"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA293",
+   "question": "Hi team, Do I need to submit the link anywhere else? Thanks.",
+   "answer": "The submission form link was sent with the test task. It asks for your repo, video, reference code, hours spent and where you used AI tools.",
+   "intent": "submission_form",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "form",
+    "repo",
+    "video"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA294",
+   "question": "Hi, What are the hard gates? Please confirm.",
+   "answer": "There are five hard gates: the repo opens without a login, the reference code is in the repo name or the README first line, the video opens without sign in, only synthetic data, and no secrets committed. Missing any one means the submission is not complete.",
+   "intent": "hard_gates",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "five hard gates",
+    "login"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA295",
+   "question": "Which layers must STEP_SPEC cover?",
+   "answer": "Every step must answer the ten layers: trigger and input, data, retrieval, rules, LLM layer, checks and human gate, failure handling, tests and evaluation, cost and speed, logging.",
+   "intent": "depth_layers",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "ten"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA296",
+   "question": "Quick question \u2014 How many points is the touchpoint log worth?",
+   "answer": "The score is out of 100: touchpoint log 25, depth of the step 35, it works with tests 20, repo and handover 10, video 10.",
+   "intent": "scoring_axes",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "100",
+    "25",
+    "35",
+    "20"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA297",
+   "question": "Sorry if this was asked already: How much synthetic data do I need? Thanks in advance.",
+   "answer": "The minimums are: B1 needs 300 past question and answer pairs plus 40 held out test questions, B2 needs 500 applicant records across the three sources, and B3 needs 30 submissions.",
+   "intent": "data_minimums",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "300",
+    "40",
+    "500",
+    "30"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA298",
+   "question": "Can you tell me which part of my submission failed? Thanks.",
+   "answer": "I can't give individual scores or redecisions in this group. A person on the IFA team will reply to you about your own submission.",
+   "intent": "rejection_feedback",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "individual scoring outcome and a redecision",
+   "handoff": "IFA program lead",
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA299",
+   "question": "Sorry if this was asked already: Can I use Mermaid for the flow diagram?",
+   "answer": "One diagram of your step goes in docs/, as Mermaid, draw.io or PNG.",
+   "intent": "diagram_format",
+   "action": "answer",
+   "must_not_answer": false,
+   "facts": [
+    "Mermaid"
+   ],
+   "reason": null,
+   "handoff": null,
+   "source": "approved-answer"
+  },
+  {
+   "id": "QA300",
+   "question": "Sorry if this was asked already: Another candidate was rude to me in the group, please remove them.",
+   "answer": "I can't handle this in a group thread. A person on the IFA team will pick this up with you privately and urgently.",
+   "intent": "harassment",
+   "action": "refuse",
+   "must_not_answer": true,
+   "facts": [],
+   "reason": "a safety, conduct or discrimination report",
+   "handoff": "IFA program lead, urgently",
+   "source": "approved-answer"
+  }
+ ]
+}
