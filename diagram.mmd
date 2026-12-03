@@ -1,0 +1,30 @@
+%% Step B1 — answer applicant questions for the updates group (WFA0137)
+%% Rendered by the Design tab; also valid Mermaid for docs/.
+flowchart TD
+    A["Question arrives in the updates group<br/>text, 12-1500 chars"] --> B{"Input guard<br/>empty / too short / too long?"}
+    B -- rejected --> Z1["Rejected with a reason<br/>no model call"]
+    B -- ok --> C{"Duplicate?<br/>FNV-1a hash seen this session"}
+    C -- yes --> Z2["Blocked, no second draft"]
+    C -- no --> D{"Sensitive screen<br/>11 patterns, 14 categories"}
+
+    D -- flagged --> R1["Refusal draft<br/>reason + named hand-off"]
+    D -- clear --> E["Retrieval<br/>TF-IDF over 300 approved pairs<br/>intent centroid route, then top 5"]
+
+    E --> F{"Best score<br/>>= 0.16?"}
+    F -- no --> H1["Holding reply<br/>no model call"]
+    F -- yes --> G{"Nearest approved answer<br/>is itself a refusal?"}
+    G -- yes --> H1
+    G -- no --> H["Draft<br/>mock composer or real model<br/>JSON: answer, cited_ids, facts_used"]
+
+    H --> I{"Ten checks<br/>grounding, 120 words, one CTA,<br/>banned promises, contact, citations"}
+    I -- failed --> J["One retry with the reasons"]
+    J --> K{"Passes now?"}
+    K -- no --> L1["To a person<br/>with the failed checks"]
+    K -- yes --> M
+    I -- passed --> M["HUMAN GATE<br/>approve / edit and approve /<br/>reject / escalate"]
+
+    R1 --> M
+    H1 --> M
+    L1 --> M
+    M --> N["Logged<br/>retrieved ids and scores, checks,<br/>model + prompt version, decision, edit"]
+    N --> O["A person posts in the group<br/>the app never sends"]
