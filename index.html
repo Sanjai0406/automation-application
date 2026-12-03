@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>WFA0137 · B1 Applicant question desk</title>
+<meta name="description" content="Step B1 for the IFA Workflow Automation test task: drafts answers to applicant questions for the updates group, refuses what must not be answered, and waits for a human." />
+<link rel="stylesheet" href="assets/styles.css" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b6b5f'/><text x='16' y='22' font-family='monospace' font-size='15' fill='white' text-anchor='middle'>B1</text></svg>" />
+</head>
+<body>
+
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <div class="brand-row">
+        <span class="ref" title="Reference code">WFA0137</span>
+        <h1>B1 · Applicant question desk</h1>
+      </div>
+      <p class="sub">Answers questions in the IFA hackathon updates group. Sensitive questions are refused, nothing is posted without a human.</p>
+    </div>
+    <div class="top-right">
+      <span class="pill" id="modelPill" title="Model path in use">mock model</span>
+      <button class="ghost small" id="openSettings" type="button">Model settings</button>
+    </div>
+  </div>
+  <nav class="tabs" id="tabs" aria-label="Sections">
+    <button data-tab="desk" class="active" type="button">Desk</button>
+    <button data-tab="evaluate" type="button">Evaluation</button>
+    <button data-tab="tests" type="button">Tests</button>
+    <button data-tab="log" type="button">Run log</button>
+    <button data-tab="touchpoints" type="button">Part A · Touchpoints</button>
+    <button data-tab="spec" type="button">Step spec</button>
+    <button data-tab="design" type="button">Design</button>
+  </nav>
+</header>
+
+<main>
+
+  <!-- ============================= DESK ============================= -->
+  <section id="tab-desk" class="tab-panel active">
+    <div class="grid-desk">
+
+      <div class="col">
+        <div class="card">
+          <div class="card-head">
+            <h2><span class="step">1</span> Incoming question</h2>
+            <span class="hint" id="qmeta">0 / 1500 characters</span>
+          </div>
+          <label class="sr" for="q">Applicant question</label>
+          <textarea id="q" rows="4" maxlength="1500" placeholder="Paste the question exactly as it arrived in the updates group…"></textarea>
+          <div class="chips" id="examples" aria-label="Example questions"></div>
+          <div class="row between">
+            <label class="inline"><input type="checkbox" id="simulateFailure" /> <span>Simulate a model outage</span></label>
+            <button class="primary" id="run" type="button">Run step</button>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2><span class="step">2</span> Pipeline trace</h2>
+            <span class="hint" id="traceMeta">not run yet</span>
+          </div>
+          <ol class="trace" id="trace">
+            <li class="trace-empty">Run a question to see every stage, and where it stopped.</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card" id="resultCard">
+          <div class="card-head">
+            <h2><span class="step">3</span> Draft for review</h2>
+            <span class="badge" id="statusBadge">idle</span>
+          </div>
+
+          <div id="resultEmpty" class="empty-state">
+            <p>No draft yet.</p>
+            <p class="small">The step screens the question, retrieves the closest approved answers, drafts a reply, checks it with code, then stops at a human gate.</p>
+          </div>
+
+          <div id="resultBody" hidden>
+            <div class="bubble-wrap">
+              <div class="bubble" id="draftText"></div>
+              <div class="bubble-meta" id="draftMeta"></div>
+            </div>
+
+            <div class="facts" id="factsRow"></div>
+
+            <details class="sources" id="sourcesBox" open>
+              <summary>Retrieved approved answers</summary>
+              <ul id="sources"></ul>
+            </details>
+
+            <div class="checks">
+              <div class="checks-head">
+                <h3>Checks run after the model</h3>
+                <span class="hint" id="checksScore"></span>
+              </div>
+              <ul id="checks"></ul>
+            </div>
+
+            <div class="gate" id="gate">
+              <h3>Human gate</h3>
+              <p class="small" id="gateNote"></p>
+              <label class="sr" for="editText">Edit before posting</label>
+              <textarea id="editText" rows="4"></textarea>
+              <div class="row wrap">
+                <button class="ok" data-decision="approved" type="button">Approve &amp; copy</button>
+                <button class="ghost" data-decision="edited" type="button">Approve edited</button>
+                <button class="ghost" data-decision="rejected" type="button">Reject</button>
+                <button class="warn" data-decision="escalated" type="button">Escalate to a person</button>
+              </div>
+              <p class="small decision" id="decisionNote"></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= EVALUATION ============================= -->
+  <section id="tab-evaluate" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>Held-out evaluation</h2>
+        <button class="primary" id="runEval" type="button">Run on 40 held-out questions</button>
+      </div>
+      <p class="small">40 questions the step has never seen: 26 answerable, 14 that must not be answered automatically. Held-out questions are reworded on purpose, so retrieval has to generalise instead of matching a near-duplicate.</p>
+      <div class="metrics" id="metrics">
+        <p class="hint">Not run in this session yet. The committed numbers from <code>npm run eval</code> are in <code>results/evaluation.json</code>.</p>
+      </div>
+      <div class="table-wrap" id="evalTableWrap" hidden>
+        <table class="data" id="evalTable">
+          <thead>
+            <tr><th>id</th><th>question</th><th>expected</th><th>got</th><th>route</th><th>facts</th><th>checks</th><th>ms</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= TESTS ============================= -->
+  <section id="tab-tests" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>Unit and behaviour tests</h2>
+        <button class="primary" id="runTests" type="button">Run test suite</button>
+      </div>
+      <p class="small">The same suite as <code>npm test</code> in the repo, running in your browser against the same pipeline code.</p>
+      <div class="test-summary" id="testSummary"></div>
+      <ul class="tests" id="testList"></ul>
+    </div>
+  </section>
+
+  <!-- ============================= LOG ============================= -->
+  <section id="tab-log" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>Run log</h2>
+        <div class="row">
+          <button class="ghost small" id="exportLogJson" type="button">Export JSON</button>
+          <button class="ghost small" id="exportLogCsv" type="button">Export CSV</button>
+          <button class="ghost small danger" id="clearLog" type="button">Clear</button>
+        </div>
+      </div>
+      <p class="small">One row per run: what came in, what was retrieved and with what score, which checks passed, which model and prompt version ran, what the person decided, and any edit. Stored in this browser only.</p>
+      <div class="table-wrap">
+        <table class="data" id="logTable">
+          <thead><tr><th>run</th><th>when</th><th>question</th><th>action</th><th>checks</th><th>decision</th><th>ms</th><th></th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <p class="hint" id="logEmpty">No runs logged yet.</p>
+    </div>
+  </section>
+
+  <!-- ============================= TOUCHPOINTS ============================= -->
+  <section id="tab-touchpoints" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>Part A · Touchpoint log</h2>
+        <div class="row">
+          <button class="ghost small" id="addTouchpoint" type="button">Add row</button>
+          <button class="ghost small" id="exportTouchpointsCsv" type="button">Export CSV</button>
+          <button class="ghost small" id="exportTouchpointsMd" type="button">Export Markdown</button>
+        </div>
+      </div>
+      <p class="warn-line">The rows below are placeholders built from the test task brief. Replace them with the touchpoints you actually received: inventing touchpoints costs points, and only you know what reached you.</p>
+      <div class="table-wrap wide">
+        <table class="data edit" id="touchTable">
+          <thead>
+            <tr>
+              <th>id</th><th>received_at</th><th>channel</th><th>sender</th><th>content</th>
+              <th>asked_you_to</th><th>you_did</th><th>your_state_after</th>
+              <th>automation_design</th><th>what_could_go_wrong</th><th></th>
+            </tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="grid-two">
+      <div class="card">
+        <div class="card-head"><h2>Inconsistencies</h2></div>
+        <p class="small">One inconsistency is visible in the brief itself. Quote both places, say which you followed and why. The deliberate inconsistency between two touchpoints can only come from your own log.</p>
+        <textarea id="inconsistencies" rows="12"></textarea>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>Defects</h2></div>
+        <p class="small">Anything confusing, broken, slow, or able to lose a candidate, with a fix. Edit freely: keep what you really noticed.</p>
+        <textarea id="defects" rows="12"></textarea>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================= SPEC ============================= -->
+  <section id="tab-spec" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>STEP_SPEC.md</h2>
+        <div class="row">
+          <button class="ghost small" id="downloadSpec" type="button">Download</button>
+        </div>
+      </div>
+      <p class="small">The step, layer by layer, using the ten layers from the brief. This is the file in <code>STEP_SPEC.md</code>.</p>
+      <article class="md" id="specBody"><p class="hint">Loading…</p></article>
+    </div>
+  </section>
+
+  <!-- ============================= DESIGN ============================= -->
+  <section id="tab-design" class="tab-panel">
+    <div class="card">
+      <div class="card-head">
+        <h2>The flow, as built</h2>
+        <div class="row">
+          <button class="ghost small" id="downloadDiagram" type="button">Download Mermaid</button>
+        </div>
+      </div>
+      <div class="flow" id="flow">
+        <div class="flow-node"><span class="n">1</span><div><b>Question in</b><small>WhatsApp updates group, pasted as text</small></div><span class="tag auto">rules</span></div>
+        <div class="flow-node"><span class="n">2</span><div><b>Input guard</b><small>empty, too short, over 1500 characters, duplicate hash</small></div><span class="tag auto">rules</span></div>
+        <div class="flow-node branch"><span class="n">3</span><div><b>Sensitive screen</b><small>14 categories: money, extension, complaint, personal, legal, contact…</small></div><span class="tag human">human</span>
+          <div class="branch-out"><span>flagged → refusal draft → program lead</span></div>
+        </div>
+        <div class="flow-node"><span class="n">4</span><div><b>Retrieval</b><small>TF-IDF over 300 approved answers, intent routed first, top 5, threshold 0.16</small></div><span class="tag auto">code</span></div>
+        <div class="flow-node branch"><span class="n">5</span><div><b>Draft</b><small>mock composer, or a real model through the same JSON contract</small></div><span class="tag model">model</span>
+          <div class="branch-out"><span>retrieval empty → holding reply → a person replies</span></div>
+        </div>
+        <div class="flow-node"><span class="n">6</span><div><b>Ten checks</b><small>grounding, word count, one call to action, banned promises, contact details, citations</small></div><span class="tag auto">code</span>
+          <div class="branch-out"><span>fail → one retry with the reasons → still failing → a person</span></div>
+        </div>
+        <div class="flow-node"><span class="n">7</span><div><b>Human gate</b><small>approve, edit and approve, reject, or escalate. Nothing posts by itself.</small></div><span class="tag human">human</span></div>
+        <div class="flow-node"><span class="n">8</span><div><b>Log</b><small>retrieved ids and scores, checks, model and prompt version, decision, edit</small></div><span class="tag auto">code</span></div>
+      </div>
+    </div>
+
+    <div class="grid-two">
+      <div class="card">
+        <div class="card-head"><h2>Cost and speed</h2></div>
+        <div id="costPanel" class="kv"><p class="hint">Run the evaluation to fill this from measured token counts.</p></div>
+      </div>
+      <div class="card">
+        <div class="card-head"><h2>Decisions worth arguing about</h2></div>
+        <ul class="decisions">
+          <li><b>Rules before the model.</b> A sensitive question never reaches the model, so no prompt can talk it into answering a pay dispute. The model only drafts the cases the rules leave open.</li>
+          <li><b>Retrieval, not fine-tuning.</b> 300 approved answers are looked up at answer time. Fine-tuning on 300 examples would memorise them and still invent the next date.</li>
+          <li><b>Nothing posts automatically.</b> Every draft stops at a person, including refusals. Version 1 has no auto-send, because one wrong date in a public group is worse than one minute of review.</li>
+          <li><b>The model may not set facts.</b> It picks wording and order from retrieved approved text. Every date and number it writes is checked against the brief and those answers.</li>
+          <li><b>Escalation is its own outcome.</b> Not answering and refusing are different things: an unclear question goes to a person, not to a canned refusal.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="card-head"><h2>What this does not do</h2></div>
+      <ul class="decisions">
+        <li>It does not post to WhatsApp. The group is read and written by a person; the step prepares the message and copies it.</li>
+        <li>Retrieval is lexical. On reworded held-out questions it routes to the right intent about 7 times in 10, which is exactly why the human gate exists. Swapping TF-IDF for embeddings is the next change, and the interface already takes any 5 retrieved pairs.</li>
+        <li>The mock composer copies approved wording. It is a stand-in for a model, clearly marked, so the whole thing runs without a key.</li>
+      </ul>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div>
+    <span class="ref small">WFA0137</span>
+    <span class="small">Step B1 · synthetic data only · no real applicant data in this build</span>
+  </div>
+  <span class="small" id="footMeta"></span>
+</footer>
+
+<!-- settings dialog -->
+<dialog id="settingsDialog">
+  <form method="dialog" class="dialog-body">
+    <h2>Model settings</h2>
+    <p class="small">With no key, the step uses the clearly marked mock composer. With a key, it calls an OpenAI-compatible <code>/chat/completions</code> endpoint using the same JSON contract. The key stays in this tab's session storage and is never written to the repo or to a file.</p>
+    <label>Base URL <input id="cfgBaseUrl" type="url" placeholder="https://api.example.com/v1" autocomplete="off" /></label>
+    <label>Model <input id="cfgModel" type="text" placeholder="model-name" autocomplete="off" /></label>
+    <label>API key <input id="cfgKey" type="password" placeholder="sk-…" autocomplete="off" /></label>
+    <p class="small" id="settingsNote"></p>
+    <div class="row end">
+      <button class="ghost" id="clearKey" type="button">Use mock</button>
+      <button class="primary" id="saveKey" type="button">Save for this session</button>
+    </div>
+  </form>
+</dialog>
+
+<script type="module" src="assets/app.js"></script>
+</body>
+</html>
